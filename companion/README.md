@@ -6,7 +6,9 @@ It talks to the unit over its USB serial port with the firmware's own console
 commands, and lays its screens out the way the unit does: a big SWR, a verdict,
 a trim hint and the band graph.
 
-Unofficial: not made by or affiliated with HamRadioDude or DiSlord.
+A community contribution to the DipStick project. It is separate from the
+firmware: it runs on your computer and changes nothing on the unit except the
+calibrations you choose to save from it.
 
 Version 1.2. Developed by Francois Stols, 2026.
 
@@ -96,6 +98,23 @@ gives no way to set that mark. A calibration made from the app keeps the mark of
 the slot that was loaded before, so it can be marked "imported". The unit prefers
 calibrations made on it when two cover the same band, so if it seems to pick an
 older one after you calibrate from the app, calibrate that range on the unit.
+
+## Contributing
+
+The DipStick rules in [CONTRIBUTING.md](../CONTRIBUTING.md) apply here too: one
+change per pull request, no personal information or local paths, and say whether
+a change was tried on a unit or only against the simulated one. The app's checks
+run in CI (`.github/workflows/companion.yml`) on every pull request that touches
+`companion/`.
+
+The app drives the unit over the USB shell, which the firmware's PC simulator
+doesn't cover, so a change to how it talks to the unit (sweeps, calibration,
+`capture`) needs a run on a real H4 before it is merged. Read the unit's screen
+before connecting the app: after USB commands, Tune and Antenna Check can stay
+frozen until `resume` is sent (issue #174). The app sends `resume` when it
+disconnects.
+
+Changes are listed in [CHANGELOG.md](CHANGELOG.md).
 
 ## Layout
 

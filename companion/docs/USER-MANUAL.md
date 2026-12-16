@@ -6,8 +6,8 @@ a big SWR number, a verdict, a trim hint and a graph of the band. It also lets
 you calibrate the unit, save and compare results, export data and take
 screenshots of the unit's screen.
 
-Developed by Francois Stols, 2026. This app is unofficial: it is not made by
-the author of the DipStick firmware or of NanoVNA-D.
+Developed by Francois Stols, 2026, as a community contribution to the DipStick
+project. It is separate from the firmware and installs nothing on the unit.
 
 ---
 

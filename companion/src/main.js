@@ -313,8 +313,8 @@ function showStart({ busy, message, error } = {}) {
     );
     if (message) box.append(h('p.err', { role: 'alert' }, message));
     if (error) box.append(h('p.err', { role: 'alert' }, error));
-    box.append(h('div.steps', h('div', 'Plug the NanoVNA into a USB port and switch it on. If no port shows up, check that Menu, PC link reads USB on the unit, and close other programs that use the port.'),
-      h('p.muted', { style: { fontSize: '13px', marginTop: '10px' } }, 'An unofficial companion for the DipStick firmware by HamRadioDude, built on NanoVNA-D by DiSlord.')));
+    box.append(h('div.steps', h('div', 'Plug the NanoVNA into a USB port and switch it on. If no port shows up, try a USB cable that carries data, and close other programs that use the port.'),
+      h('p.muted', { style: { fontSize: '13px', marginTop: '10px' } }, 'A companion for the DipStick firmware by HamRadioDude, built on NanoVNA-D by DiSlord.')));
   }
   root.classList.add('starting');
   root.replaceChildren(h('div.start', box), creditEl());

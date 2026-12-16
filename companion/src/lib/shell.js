@@ -119,7 +119,7 @@ export class Shell {
         if (!(e instanceof TimeoutError)) throw e;
       }
     }
-    throw new TimeoutError('No "ch>" prompt. Is this a NanoVNA, and is its PC link set to USB?');
+    throw new TimeoutError('No "ch>" prompt. Is this a NanoVNA, switched on and not in update mode?');
   }
 
   // Skip the echoed command line. Returns the offset after its "\r\n", or -1.

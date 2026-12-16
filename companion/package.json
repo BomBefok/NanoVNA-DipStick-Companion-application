@@ -17,7 +17,7 @@
     "dist:linux": "vite build && electron-builder --linux AppImage"
   },
   "build": {
-    "appId": "nz.local.dipstick-companion",
+    "appId": "org.dipstick.companion",
     "files": [
       "dist/**",
       "electron/**",
