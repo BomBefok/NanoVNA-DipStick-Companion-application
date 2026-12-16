@@ -1,0 +1,8 @@
+node_modules/
+dist/
+release/
+
+# The firmware root ignores build*, test and *png; the app needs these
+!build/
+!test/
+!*.png
