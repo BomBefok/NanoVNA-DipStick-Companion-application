@@ -10,7 +10,7 @@ A community contribution to the DipStick project. It is separate from the
 firmware: it runs on your computer and changes nothing on the unit except the
 calibrations you choose to save from it.
 
-Version 1.2. Developed by Francois Stols, 2026.
+Version 1.3. Developed by Francois Stols, 2026.
 
 **Full instructions are in the [user manual](docs/USER-MANUAL.md)** (also
 `USER-MANUAL.pdf`): requirements, USB drivers and the COM port, every screen,
@@ -23,10 +23,11 @@ calibration, troubleshooting.
    and 11; the unit appears as a COM port under Device Manager > Ports.
    Windows 7 and 8 need ST's
    [Virtual COM Port driver](https://www.st.com/stsw-stm32102).
-2. Unzip and double-click `DipStick-Companion-1.2.0-portable.exe`. Nothing is
-   installed. If SmartScreen warns (the file isn't signed), choose More info,
-   then Run anyway.
-3. A splash screen shows the app loading, drawn as a sweep across a band.
+2. Unzip `DipStick-Companion-1.3.0-windows.zip`, open the `Program` folder and
+   double-click `DipStick Companion.exe`. Nothing is installed. If SmartScreen
+   warns (the file isn't signed), choose More info, then Run anyway.
+3. A splash screen shows the app loading, drawn as a sweep across a band, until
+   the app is ready.
 4. Close NanoVNA-Saver or any terminal using the port, then click **Connect the
    NanoVNA**. With one NanoVNA plugged in it connects straight away; otherwise
    pick its COM port.

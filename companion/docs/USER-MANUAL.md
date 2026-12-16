@@ -1,4 +1,4 @@
-# DipStick Companion 1.2: user manual
+# DipStick Companion 1.3: user manual
 
 DipStick Companion is a Windows app for the NanoVNA-H4 running the DipStick
 firmware. It connects over USB and shows the readings the way the unit does:
@@ -49,29 +49,30 @@ macOS and Linux can run the app from the source code (section 17).
 
 ## 2. Installing and starting the app
 
-The app comes as one file, `DipStick-Companion-1.2.0-portable.exe`. There is no
-installer: it runs straight from the folder you put it in.
+The app comes as a folder. There is no installer: it runs straight from the
+folder you put it in.
 
-1. Unzip `DipStick-Companion-1.2.0-windows.zip` into a folder of your choice,
+1. Unzip `DipStick-Companion-1.3.0-windows.zip` into a folder of your choice,
    for example `Documents\DipStick Companion`.
-2. Double-click `DipStick-Companion-1.2.0-portable.exe`.
+2. Open the `Program` folder and double-click `DipStick Companion.exe`. Keep the
+   other files in `Program` next to it: the app needs them.
 3. The first time, Windows SmartScreen may say *Windows protected your PC*,
    because the app isn't signed. Click **More info**, then **Run anyway**.
    Windows remembers this for the file.
-4. The splash screen shows while the app loads. Its progress is drawn as a
-   sweep running across a band, with the dip marked when the sweep passes it.
+4. The splash screen shows at once and stays while the app loads. Its progress is
+   drawn as a sweep running across a band, with the dip marked when the sweep
+   passes it. The app opens when it's ready. The version is in the title bar.
 
 ![Splash screen](images/splash.png)
 
-To make a shortcut, right-click the .exe, choose **Show more options** (Windows 11),
-then **Send to → Desktop (create shortcut)**.
+To make a shortcut, right-click `DipStick Companion.exe`, choose **Show more
+options** (Windows 11), then **Send to → Desktop (create shortcut)**.
 
-The portable .exe unpacks itself to a temporary folder each time it starts, so
-the first second or two can feel slow. Your settings and saved results are kept
-in your Windows user profile, not next to the .exe, so moving the .exe loses
-nothing.
+Your settings and saved results are kept in your Windows user profile, not in
+the app's folder, so moving the folder or putting a new version in its place
+loses nothing.
 
-To remove the app, delete the .exe. To remove its settings and saved results
+To remove the app, delete its folder. To remove its settings and saved results
 too, delete the folder `%APPDATA%\DipStick Companion`.
 
 ---
@@ -380,6 +381,7 @@ Settings are kept on this computer.
 | **NO CAL on a band** | No saved calibration covers it. Calibrate that range (section 12), or use This band only. |
 | **Readings look wrong** | Check the status bar says CAL OK. Recalibrate if the cable or adaptors between the unit and the antenna changed. |
 | **"The NanoVNA was disconnected"** | The USB link dropped, often from a loose cable or the battery running out. Plug it back in and connect again. |
+| **Slow to start** | Use `DipStick Companion.exe` in the `Program` folder. The single-file portable .exe, if you built one, unpacks itself on every start. |
 | **SmartScreen blocks the app** | Click More info, then Run anyway. The app isn't code-signed. |
 | **The screenshot is sideways** | Press Turn until it's upright. |
 | **The window is small or cramped** | Maximise it. Below 1180 pixels wide the menu hints are hidden to make room. |
@@ -400,7 +402,7 @@ Other commands:
 |---|---|
 | `npm test` | The unit tests (shell protocol, scans, calibration, analysis) |
 | `npm run build`, then `npx vite preview --port 4173` and `npm run e2e` | The end-to-end checks of every screen, in demo mode |
-| `npm run dist:win` | Builds the Windows portable .exe into `release/` |
+| `npm run dist:win` | Builds the Windows app into `release/`: the folder `win-unpacked/` and a single-file portable .exe |
 | `npm run dist:mac`, `npm run dist:linux` | Builds for macOS (on a Mac) or Linux |
 
 On Linux, add yourself to the `dialout` group to use serial ports

@@ -327,5 +327,8 @@ async function attempt(kind) {
 
 window.addEventListener('beforeunload', () => { app.vna?.release(); });
 
+document.title = `DipStick Companion ${VERSION}`;
 showStart();
+// Tell Electron the first screen is drawn, with its fonts, so the splash can hand over
+document.fonts.ready.then(() => requestAnimationFrame(() => requestAnimationFrame(() => window.desktop?.ready?.())));
 if (new URLSearchParams(location.search).has('demo')) attempt('demo');
